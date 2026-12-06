@@ -8,16 +8,16 @@
                            :git/sha "a61f5ef71f56033c7a6765f400a5978ee76b7b6b"}
         ;; jolt.http.sse, the default transport
         jolt-lang/http-client {:git/url "https://github.com/jolt-lang/http-client"
-                               :git/tag "v0.1.10"
-                               :git/sha "bf1485ebd44b798d96306913ad800e76a9f58957"}}
+                               :git/tag "v0.1.13"
+                               :git/sha "4763b4682002e9233822fccff74b8d295e3c3ad8"}}
 
  :aliases {:test {:extra-paths ["test" "examples"]
                   ;; real servers for the end-to-end tests: ring-chez for SSE,
                   ;; glimmer-datastar for the JSON example's signal parsing
                   :extra-deps {jolt-lang/ring-chez-adapter
                                {:git/url "https://github.com/jolt-lang/ring-chez-adapter"
-                                :git/tag "v0.10.1"
-                                :git/sha "387cf67ea7b6a8573c6ee6abca6026a45bc3b6bf"}
+                                :git/tag "v0.13.1"
+                                :git/sha "6e9f97ff1ba77bf0414fb7025c848523349ca03e"}
                                jolt-lang/glimmer-datastar
                                {:git/url "https://github.com/jolt-lang/glimmer-datastar"
                                 :git/tag "v0.1.14"
@@ -28,8 +28,8 @@
            :examples {:extra-paths ["examples"]
                       :extra-deps {jolt-lang/ring-chez-adapter
                                    {:git/url "https://github.com/jolt-lang/ring-chez-adapter"
-                                    :git/tag "v0.10.1"
-                                    :git/sha "387cf67ea7b6a8573c6ee6abca6026a45bc3b6bf"}
+                                    :git/tag "v0.13.1"
+                                    :git/sha "6e9f97ff1ba77bf0414fb7025c848523349ca03e"}
                                    jolt-lang/glimmer-datastar
                                    {:git/url "https://github.com/jolt-lang/glimmer-datastar"
                                     :git/tag "v0.1.14"
